@@ -10,5 +10,8 @@
 
 The most gang to ever gang
 
-.
+<img src= "https://cdn.discordapp.com/attachments/1310614366462410825/1576197465156096131/Screenshot_2026-11-23_025732_1.png?ex=6b0c0bc8&is=6b0aba48&hm=32c91567c8d853ca5b81b600b017deb3ebc96b5aca0a46949790ec2265f9acf8" />
+
+The most jerry to ever jerry
+
 ![](https://komarev.com/ghpvc/?username=S0CIALLY-AWKWARD&color=red)
