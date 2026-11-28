@@ -2,7 +2,7 @@
 
   .   ´🌈｀.  ׄ: . https://celestez.atabook.org/ ㅤ.ㅤ https://strawberrypanic.straw.page
 
-<img src="https://media.discordapp.net/attachments/1310614366462410825/1573591213053845574/rainbow-factory-3d.gif?ex=6b029085&is=6b013f05&hm=bfb435fc7f34a13fb9f56106d7be18e36c52388713cf18eb45af77ba478385ec" />
+<img src="https://cdn.discordapp.com/attachments/1310614366462410825/1576352483394064464/download_41_1.jpg?ex=6b0c9c27&is=6b0b4aa7&hm=ef8fa3ac7175f2f460af37bdcb7db5aa4f7f67a06622e6af44094b866e85bde4" />
 
 (˶ᵔ ᵕ ᵔ˶)
 
