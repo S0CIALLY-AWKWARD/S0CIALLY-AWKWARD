@@ -15,3 +15,5 @@ The most gang to ever gang
 The most jerry to ever jerry
 
 ![](https://komarev.com/ghpvc/?username=S0CIALLY-AWKWARD&color=red)
+
+<img src= "https://64.media.tumblr.com/e7383e93fddde1250ffc9a033e04a95b/052b65b0d44322d9-5d/s400x600/4d83f9b96fdb57ec24f1808f6ab528122bb6c9c9.gifv" /> <img src= "https://64.media.tumblr.com/e7383e93fddde1250ffc9a033e04a95b/052b65b0d44322d9-5d/s400x600/4d83f9b96fdb57ec24f1808f6ab528122bb6c9c9.gifv" />
