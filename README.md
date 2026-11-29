@@ -17,3 +17,7 @@ The most jerry to ever jerry
 ![](https://komarev.com/ghpvc/?username=S0CIALLY-AWKWARD&color=red)
 
 <img src= "https://64.media.tumblr.com/e7383e93fddde1250ffc9a033e04a95b/052b65b0d44322d9-5d/s400x600/4d83f9b96fdb57ec24f1808f6ab528122bb6c9c9.gifv" />
+
+.
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31p2sljgza7n7txlc42tkpbcdkum&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&mode=dark&bar_color=f49e4e&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
