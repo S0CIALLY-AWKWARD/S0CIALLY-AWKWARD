@@ -6,6 +6,8 @@
 
 (˶ᵔ ᵕ ᵔ˶)
 
+<img src= "https://64.media.tumblr.com/e7383e93fddde1250ffc9a033e04a95b/052b65b0d44322d9-5d/s400x600/4d83f9b96fdb57ec24f1808f6ab528122bb6c9c9.gifv" />
+
 <img src= "https://cdn.discordapp.com/attachments/1310614366462410825/1576038926089592872/Screenshot_2026-11-27_194919.png?ex=6b0b7821&is=6b0a26a1&hm=1c0a6dce47c6960bc85caa8807a7c66379ee52d342fba0aa89d545d2d527d0ec" />
 
 The most gang to ever gang
