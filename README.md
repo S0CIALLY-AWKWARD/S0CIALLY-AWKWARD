@@ -23,3 +23,7 @@ The most jerry to ever jerry
 .
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31p2sljgza7n7txlc42tkpbcdkum&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&mode=dark&bar_color=f49e4e&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+
+<img src= "https://cdn.discordapp.com/attachments/1207786518031376424/1576952767707349084/Screenshot_2026-11-30_082534.png?ex=6b0ecb36&is=6b0d79b6&hm=dac0d4921792150b5e86a808bed5d35afb6ba40b73416ddfaba29126bbb3fd43" />
+
+yoooooo... 👀
